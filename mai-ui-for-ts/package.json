@@ -1,0 +1,28 @@
+{
+  "name": "mai-ui-for-ts",
+  "version": "1.0.0",
+  "description": "TypeScript implementation of MAI-UI Mobile Foundation GUI Agents",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "clean": "rm -rf dist"
+  },
+  "keywords": [
+    "gui-agent",
+    "mobile-automation",
+    "vision-language-model"
+  ],
+  "license": "Apache-2.0",
+  "dependencies": {
+    "openai": "^4.0.0",
+    "handlebars": "^4.7.8",
+    "pngjs": "^7.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "@types/node": "^20.0.0",
+    "@types/handlebars": "^4.1.0"
+  }
+}
